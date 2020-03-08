@@ -18,10 +18,11 @@ Envelopes are applied by choosing the appropriate MIDI program, as [defined in t
 
 ## Attenuation
 
-The lower "nibble" of the byte defines the attenuation:
+The lower "nibble" of the byte defines the attenuation (15 possible values):
 
 ```
 0x?0 = Minimum (loudest)
+...
 0x?F = Maximum (silence)
 ```
 

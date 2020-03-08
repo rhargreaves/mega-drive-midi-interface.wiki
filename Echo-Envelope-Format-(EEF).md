@@ -1,4 +1,4 @@
-PSG envelopes are defined using a format called the Echo Envelope Format (or EEF) introduced with the [Echo sound engine](https://github.com/sikthehedgehog/Echo). It's mostly faithful to the original spec, with [some differences](#Differences-to-the-original-Echo-EEF-specification).
+PSG envelopes are defined using a format called the Echo Envelope Format (or EEF) introduced with the [Echo sound engine](https://github.com/sikthehedgehog/Echo). This project's implementation is mostly faithful to the original spec, with [some differences](#Differences-to-the-original-Echo-EEF-specification).
 
 An envelope is declared as an array of bytes, where each byte represents a tick. For example:
 

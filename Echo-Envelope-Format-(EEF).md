@@ -57,7 +57,15 @@ You can loop the envelope by specifying `EEF_LOOP_START` and marking the end eit
 
 ## Note Release
 
-If a note up event is received, the envelope will stop immediately unless it is in the middle of a loop, in which case it will complete the current loop iteration and then play any events after the loop (if any).
+If a note up event is received, the envelope will stop immediately unless it is in the middle of a loop, in which case it will complete the current loop iteration and then continue with any defined steps after the loop.
+
+## How does this map to ADSR?
+
+Roughly:
+
+* Attack & Decay = Steps before loop
+* Sustain = Loop
+* Release = Steps after loop
 
 ## Differences to the original Echo EEF specification
 

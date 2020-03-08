@@ -18,7 +18,7 @@ Envelopes are applied by choosing the appropriate MIDI program, as [defined in t
 
 ## Attenuation
 
-The lower "nibble" of the byte defines the attenuation (15 possible values):
+The lower nibble of the byte defines the attenuation (15 possible values):
 
 ```
 0x?0 = Minimum (loudest)
@@ -30,7 +30,7 @@ Applying attenuation within a loop can be used to achieve a tremolo effect.
 
 ## Pitch Shift
 
-The upper "nibble" can be used to define a pitch shift:
+The upper nibble can be used to define a pitch shift:
 
 ```
       0x0? = No pitch shift

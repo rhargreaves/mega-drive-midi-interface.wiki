@@ -1,6 +1,6 @@
-PSG envelopes are defined using a format based on the EEF format introduced with the [Echo sound engine](https://github.com/sikthehedgehog/Echo). It's mostly faithful to the original spec, with [some differences](#Differences-to-the-original-Echo-EEF-specification)
+PSG envelopes are defined using a format called the Echo Envelope Format (or EEF) introduced with the [Echo sound engine](https://github.com/sikthehedgehog/Echo). It's mostly faithful to the original spec, with [some differences](#Differences-to-the-original-Echo-EEF-specification).
 
- Essentially, an envelope is declared as an array of 8-bit integers. For example:
+An envelope is declared as an array of bytes, where each byte represents a tick. For example:
 
 ```c
 u8 envelope[] = { 0x00, 0x01, 0x01, 0x01, 0x01, 
@@ -10,7 +10,7 @@ u8 envelope[] = { 0x00, 0x01, 0x01, 0x01, 0x01,
     0x0B, 0x0C, 0x0D, 0x0E, 0x0F, EEF_END }
 ```
 
-EEF instruments are defined as a byte per tick. The tick's frequency is either 60 Hz for NTSC systems or 50 Hz for PAL. The byte defines the appropriate pitch shift & attenuation to be applied.
+The tick's frequency is either 60 Hz for NTSC systems or 50 Hz for PAL. The byte defines the appropriate pitch shift & attenuation to be applied.
 
 Envelopes are applied by choosing the appropriate MIDI program, as [defined in the code](https://github.com/rhargreaves/mega-drive-midi-interface/blob/master/src/envelopes.c).
 

@@ -41,7 +41,7 @@ The upper "nibble" can be used to define a pitch shift:
 0x7? = +5 st        0xE? = -5 st
 ```
 
-Applying pitch shift within a loop can be used to achieve a vibrato effect.
+Applying pitch shift within a loop can be used to achieve a vibrato effect. Note that these values are different to the original EEF specification, so existing instruments may need to be adjusted to suit.
 
 ## Markers
 

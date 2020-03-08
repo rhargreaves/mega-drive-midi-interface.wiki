@@ -1,4 +1,6 @@
-PSG envelopes are defined using a similar format to the [Echo sound engine](https://github.com/sikthehedgehog/Echo) with some notable differences. Essentially, an envelope is declared as an array of 8-bit integers. For example:
+PSG envelopes are defined using a format based on the EEF format introduced with the [Echo sound engine](https://github.com/sikthehedgehog/Echo). It's mostly faithful to the original spec, with [some differences](#Differences-to-the-original-Echo-EEF-specification)
+
+ Essentially, an envelope is declared as an array of 8-bit integers. For example:
 
 ```c
 u8 envelope[] = { 0x00, 0x01, 0x01, 0x01, 0x01, 

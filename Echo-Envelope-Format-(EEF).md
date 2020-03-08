@@ -50,7 +50,7 @@ Applying pitch shift within a loop can be used to achieve a vibrato effect. Note
 You can loop the envelope by specifying `EEF_LOOP_START` (`0xFE`) and marking the end either with `EEF_END` or `EEF_LOOP_END` (`0xFD`):
 
 * `EEF_END` marks the end of the envelope, as well as the loop. You cannot define anything after that point. When the note is released, the envelope will end.
-* `EEF_LOOP_END` to mark the end of the loop will allow you to specify what happens when the note is released. This is useful if you wish to gradually fade out the note after the main loop section.
+* `EEF_LOOP_END` marks the end of the loop but will allow you to define steps that are followed when the note is released. This is useful if you wish to gradually fade out the note after the main loop section.
 
 ## Note Release
 

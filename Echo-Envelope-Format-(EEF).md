@@ -37,6 +37,8 @@ The upper "nibble" can be used to define a pitch shift:
 0x7? = +5 st        0xE? = -5 st
 ```
 
+Applying pitch shift within a loop can be used to achieve a vibrato effect.
+
 ## Markers
 
 There are also some bytes that have special meaning:
@@ -57,5 +59,5 @@ If a note up event is received, the envelope will stop immediately unless it is 
 
 ## Differences to the original Echo EEF specification
 
-* `EEF_LOOP_END` is 
-* The pitch shift values are different. 
+* `EEF_LOOP_END` is unsupported in the original specification.
+* The pitch shift values are different in this project, allowing for fractions of semitones.

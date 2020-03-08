@@ -8,7 +8,7 @@ u8 envelope[] = { 0x00, 0x01, 0x01, 0x01, 0x01,
     0x0B, 0x0C, 0x0D, 0x0E, 0x0F, EEF_END }
 ```
 
-EEF instruments at defined as a byte per tick. The tick's frequency is either 60 Hz for NTSC systems or 50 Hz for PAL systems. The byte defines the appropriate pitch shift & attenuation to be applied.
+EEF instruments are defined as a byte per tick. The tick's frequency is either 60 Hz for NTSC systems or 50 Hz for PAL. The byte defines the appropriate pitch shift & attenuation to be applied.
 
 ## Attenuation
 
@@ -34,7 +34,7 @@ The upper "nibble" can be used to define a pitch shift:
 0x4? = +0.5 st      0xB? = -0.5 st
 0x5? = +1 st        0xC? = -1 st
 0x6? = +2 st        0xD? = -2 st
-0x7? = +4 st        0xE? = -4 st
+0x7? = +5 st        0xE? = -5 st
 ```
 
 ## Markers
@@ -46,8 +46,16 @@ There are also some bytes that have special meaning:
 
 ## Looping
 
-You can loop the envelope by specifying `EEF_LOOP_START` and marking the end either with `EEF_END` or `EEF_LOOP_END` (see Note Release)
+You can loop the envelope by specifying `EEF_LOOP_START` and marking the end either with `EEF_END` or `EEF_LOOP_END`:
+
+*`EEF_END` marks the end of the envelope, as well as the loop. You cannot define anything after that point. When the note is released, the envelope will end.
+*`EEF_LOOP_END` to mark the end of the loop will allow you to specify what happens when the note is released. This is useful if you wish to gradually fade out the note after the main loop section.
 
 ## Note Release
 
-The MIDI interface supports an extension to the format whereby you can distinctly indicate the ending of a loop, rather than using the `EEF_END` marker. This allows you to create envelopes that continue after a note is released (useful for gradual fades etc.)
+If a note up event is received, the envelope will stop immediately unless it is in the middle of a loop, in which case it will complete the current loop iteration and then play any events after the loop (if any).
+
+## Differences to the original Echo EEF specification
+
+* `EEF_LOOP_END` is 
+* The pitch shift values are different. 

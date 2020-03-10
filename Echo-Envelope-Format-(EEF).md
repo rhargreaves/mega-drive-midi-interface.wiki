@@ -80,8 +80,7 @@ You can load a custom EEF envelope into the interface by sending the EEF encoded
 Then encode the EEF by splitting each byte into two separate nibbles and sending each nibble along the wire, big-endian. For example:
 
 ```
-EEF: FE 00 12 FF
-SysEx: 00 22 77 06 0F 0E 00 01 02 0F 0F
+EEF: FE 00 12 FF --> SysEx: 00 22 77 06 0F 0E 00 01 02 0F 0F
 ```
 
 The envelope will then replace the built-in envelopes until the console is reset.

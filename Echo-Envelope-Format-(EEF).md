@@ -14,7 +14,7 @@ The tick's frequency is either 60 Hz for NTSC systems or 50 Hz for PAL. The byte
 
 Envelopes must be terminated with `EEF_END` (`0xFF`).
 
-Envelopes are applied by choosing the appropriate MIDI program, as [defined in the code](https://github.com/rhargreaves/mega-drive-midi-interface/blob/master/src/envelopes.c).
+Built-in envelopes are applied by choosing the appropriate MIDI program, as [defined in the code](https://github.com/rhargreaves/mega-drive-midi-interface/blob/master/src/envelopes.c), or by [loading a user-defined envelope](#loading-user-defined-envelopes) via SysEx.
 
 ## Attenuation
 
@@ -69,3 +69,21 @@ Roughly:
 
 * `EEF_LOOP_END` is unsupported in the original specification.
 * The pitch shift values are different in this project, allowing for fractions of semitones.
+
+## Loading User Defined Envelopes
+
+You can load a custom EEF envelope into the interface by sending the EEF encoded after a specific SysEx sequence:
+
+```
+00 22 77 06 ...
+```
+Then encode the EEF by splitting each byte into two separate nibbles and sending each nibble along the wire, big-endian. For example:
+
+```
+EEF: FE 00 12 FF
+SysEx: 00 22 77 06 0F 0E 00 01 02 0F 0F
+```
+
+The envelope will then replace the built-in envelopes until the console is reset.
+
+

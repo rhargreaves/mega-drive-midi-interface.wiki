@@ -8,7 +8,7 @@ By default, MIDI channels are assigned in a static, one-to-one arrangement to FM
 | 7 - 9    | PSG Square Wave Tones 1 - 3 |
 | 10       | PSG Noise Channel           |
 
-You can [re-configure the MIDI mappings](#system-exclusive) by sending the appropriate SysEx message.
+You can [re-configure the MIDI mappings](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/Configuration-&-Advanced-Operations) by sending the appropriate SysEx message.
 
 ## Dynamic
 

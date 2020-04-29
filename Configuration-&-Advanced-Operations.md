@@ -1,5 +1,3 @@
-## Configuration & Advanced Operations
-
 The interface is configurable by sending SysEx messages to the Mega Drive. There are also a number of advanced operations which have a specific effect when received. A list of all possible SysEx messages are given below:
 
 | Name                            | SysEx Sequence      | Description                                                                                                                                                                                        |

@@ -1,6 +1,6 @@
 These only apply to channels mapped to FM channels:
 
-#### Global
+## Global
 
 | Description       | CC  | Range\* |
 | ----------------- | --- | ------- |
@@ -10,7 +10,7 @@ These only apply to channels mapped to FM channels:
 
 _Range determines how the possible 128 MIDI values are divided to give the respective YM2612 register value, using the formula `_midiValue / (128 / range) = registerValue` (e.g. MIDI value of 32, with a range of 8 translates into to a YM2612 register value of 2)_
 
-#### Per Channel
+## Per Channel
 
 | Parameter                                                                                                            | CC  | Range |
 | -------------------------------------------------------------------------------------------------------------------- | --- | ----- |
@@ -21,7 +21,7 @@ _Range determines how the possible 128 MIDI values are divided to give the respe
 | Stereo                                                                                                               | 77  | 4     |
 | Show Parameters on UI                                                                                                | 83  | 2     |
 
-#### Per Channel & Operator
+## Per Channel & Operator
 
 | Parameter                    | Op 1<br/>CC | Op 2<br/>CC | Op 3<br/>CC | Op 4<br/>CC | Range |
 | ---------------------------- | ----------- | ----------- | ----------- | ----------- | ----- |

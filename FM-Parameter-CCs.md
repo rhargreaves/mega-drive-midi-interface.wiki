@@ -14,7 +14,7 @@ _Range determines how the possible 128 MIDI values are divided to give the respe
 
 | Parameter                                                                                                            | CC  | Range |
 | -------------------------------------------------------------------------------------------------------------------- | --- | ----- |
-| Algorithm ([reference](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/FM-Algorithm-Operator-Routing)) | 14  | 8     |
+| Algorithm ([reference](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/FM-Algorithms)) | 14  | 8     |
 | Feedback                                                                                                             | 15  | 8     |
 | Frequency Modulation Level (FMS)                                                                                     | 75  | 8     |
 | Amplitude Modulation Level (AMS)                                                                                     | 76  | 4     |

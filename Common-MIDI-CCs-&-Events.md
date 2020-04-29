@@ -13,7 +13,7 @@ These are supported across FM and PSG channels:
 
 | CC  | Description           | Effect                                                                 | Values                                             |
 | --- | --------------------- | ---------------------------------------------------------------------- | -------------------------------------------------- |
-| 7   | Channel Volume        | Output Operator Total Level (FM),<br/>Attenuation (PSG)                | 0 - 127: [Logarithmic](src/midi.c#L24)             |
+| 7   | Channel Volume        | Output Operator Total Level (FM),<br/>Attenuation (PSG)                | 0 - 127: [Logarithmic](https://github.com/rhargreaves/mega-drive-midi-interface/blob/140b8dcf3290987bf5d63586808f8ba4b1b0dcf0/src/synth.c#L16)             |
 | 10  | Panning               | Stereo                                                                 | 0 - 31: Left<br>32 - 95: Centre<br>96 - 127: Right |
 | 120 | All Sounds Off        | Same as CC 123                                                         | Any                                                |
 | 121 | Reset All Controllers | Reset MIDI parameters and dynamic channel mappings (dynamic mode only) | Any                                                |

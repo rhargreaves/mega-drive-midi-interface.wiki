@@ -24,7 +24,7 @@ Dividing the master clock by 15 gives us the clock speed of the Zilog Z80 proces
 
 | System | Z80 CPU     |
 | ------ | ----------- |
-| PAL    | 3.57954500 MHz  |
-| NTSC   | 3.54689493 MHz  | 
+| PAL    | 3.54689493 MHz  |
+| NTSC   | 3.57954500 MHz  | 
 
 The PSG is clocked at the same speed as the Z80.

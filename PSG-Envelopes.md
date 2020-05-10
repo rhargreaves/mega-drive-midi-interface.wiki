@@ -18,7 +18,7 @@ Built-in envelopes are applied by choosing the appropriate MIDI program, as [def
 
 ## Attenuation
 
-The lower nibble of the byte defines the attenuation (15 possible values):
+The lower nibble of the byte defines the attenuation (16 possible values):
 
 ```
 0x?0 = Minimum (loudest)

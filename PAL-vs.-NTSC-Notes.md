@@ -9,7 +9,7 @@ Mega Drive/Genesis systems have different oscillators depending on the region th
 
 ## 68000 & YM2612 Clock
 
-Dividing this by 7 gives us the clock speed of the Motorola 68000 processor:
+Dividing the master clock by 7 gives us the clock speed of the Motorola 68000 processor:
 
 | System | 68k CPU     |
 | ------ | ----------- |
@@ -20,11 +20,11 @@ The YM2612 chip is clocked at the same speed of the 68k.
 
 ## Z80 & PSG Clock
 
-Dividing this by 14 gives us the clock speed of the Zilog Z80 processor:
+Dividing the master clock by 15 gives us the clock speed of the Zilog Z80 processor:
 
 | System | Z80 CPU     |
 | ------ | ----------- |
-| PAL    | 3.80024457 MHz  |
-| NTSC   | 3.83522679 MHz  | 
+| PAL    | 3.57954500 MHz  |
+| NTSC   | 3.54689493 MHz  | 
 
 The PSG is clocked at the same speed as the Z80.

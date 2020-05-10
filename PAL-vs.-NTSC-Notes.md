@@ -9,5 +9,5 @@ Dividing this by 7 gives us the clock speed of the Motorola 68000 processor:
 
 | System | 68k CPU     |
 | ------ | ----------- |
-| PAL    | 7.6004 MHz  |
-| NTSC   | 7.6704 MHz  | 
+| PAL    | 7.60042857 MHz  |
+| NTSC   | 7.67044286 MHz  | 

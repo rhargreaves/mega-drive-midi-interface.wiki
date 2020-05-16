@@ -11,4 +11,6 @@ Output operators are coloured blue. Operator 1 can also feedback into itself (se
 | 6         | <img src="https://raw.githubusercontent.com/rhargreaves/mega-drive-midi-interface/master/docs/algorithms/6.svg?sanitize=true" /> |
 | 7         | <img src="https://raw.githubusercontent.com/rhargreaves/mega-drive-midi-interface/master/docs/algorithms/7.svg?sanitize=true" /> |
 
-_Documentation on the YM2612 frequently muddles the second and third operators of algorithms 0 to 4 and 6. This is likely due to the original SEGA documentation incorrectly labelling the operator register addresses in sequential order, rather than 1st, 3rd, 2nd, 4th. This project follows the corrected register order and keeps the original algorithm shapes._
+### Algorithm shape confusion
+
+Documentation on the YM2612 frequently muddles the second and third operators of algorithms 0 to 4 and 6. This is likely due to the original SEGA documentation incorrectly labelling the operator register addresses in sequential order, rather than 1st, 3rd, 2nd, 4th. This project follows the corrected register order and keeps the original algorithm shapes.

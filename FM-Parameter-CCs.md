@@ -20,6 +20,7 @@ _Range determines how the possible 128 MIDI values are divided to give the respe
 | Amplitude Modulation Level (AMS)                                                                                     | 76  | 4     |
 | Stereo                                                                                                               | 77  | 4     |
 | Show Parameters on UI                                                                                                | 83  | 2     |
+| Device Select | 86 | 4 |
 
 ## Per Channel & Operator
 

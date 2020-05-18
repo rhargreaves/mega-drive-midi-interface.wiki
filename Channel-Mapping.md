@@ -41,7 +41,7 @@ You can use CC 86 to restrict the device channels selected to play notes for a s
 | CC Value | Description    |
 | -------- | -------------  |
 | 0 - 31   | Auto (FM or PSG tone, default) |
-| 32 - 63  | **Not implemented yet**  FM channels only |
+| 32 - 63  | **Not implemented yet** FM channels only |
 | 64 - 95  | PSG tone channels only | 
-| 96 - 127 | **Not implemented yet **  PSG noise channel only |
+| 96 - 127 | **Not implemented yet** PSG noise channel only |
 

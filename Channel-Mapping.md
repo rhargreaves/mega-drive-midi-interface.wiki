@@ -27,3 +27,21 @@ The following rules are used to determine which device channel receives the MIDI
 ### Polyphonic
 
 When polyphonic mode is enabled (CC 80), dynamic mapping mode is enabled and MIDI channel 1 is mapped to FM channels 1-6. This allows for polyphony within a single MIDI channel. In addition, any FM parameter change made will be sent to all FM channels. If all channels are busy, the note on event is dropped.
+
+### Device Select (CC 86)
+
+The interface groups all the device channels available into 3 distinct _devices_:
+
+* FM
+* PSG Tone
+* PSG Noise
+
+You can use CC 86 to restrict the device channels selected to play notes for a specific MIDI channel:
+
+| CC Value | Description    |
+| -------- | -------------  |
+| 0 - 31   | Auto (FM or PSG tone, default) |
+| 32 - 63  | **Not implemented yet**  FM channels only |
+| 64 - 95  | PSG tone channels only | 
+| 96 - 127 | **Not implemented yet **  PSG noise channel only |
+

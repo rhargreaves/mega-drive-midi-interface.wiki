@@ -22,7 +22,9 @@
 
 ### EverDrive PRO USB
 
-This method requires data to be sent to the EverDrive in a specific format so that it can be received by the interface. For now, I've forked a version of the [Hairless MIDI<->Serial Bridge](https://github.com/rhargreaves/hairless-midiserial) which supports the use of an "EverDrive PRO mode". For macOS, you can download the [binary](https://github.com/rhargreaves/hairless-midiserial/releases/tag/v0.5.1). For other OSs, you'll need to build from source.
+This method requires data to be sent to the EverDrive in a specific format so that it can be received by the interface. For now, I've forked a version of the [Hairless MIDI<->Serial Bridge](https://github.com/rhargreaves/hairless-midiserial) which supports the use of an "EverDrive PRO mode". 
+* macOS: Download the [binary](https://github.com/rhargreaves/hairless-midiserial/releases/tag/v0.5.1).
+* Other OSs: Build from source.
 
 At some point I hope to come up with a more generic way to solve this problem.
 

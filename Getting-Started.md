@@ -11,7 +11,11 @@
   - Generic flash cart for loading the ROM
   - USB serial cable for connectivity into Controller Port 2, [based on these specifications](https://github.com/rhargreaves/mega-drive-serial-port#hardware)
 
-**Whilst connectivity via the controller port might be fine for simple use cases, the controller port's relatively slow speed makes it unsuitable for playback of busy MIDI sequences. EverDrive USB connectivity is the recommended option for these cases.**
+### EverDrive USB Recommended
+
+Whilst connectivity via the controller port might be fine for simple use cases, the controller port's relatively slow speed makes it unsuitable for playback of busy MIDI sequences. EverDrive USB connectivity is the recommended option for these cases.
+
+The EverDrive's LED will also blink when MIDI data is received.
 
 ## Software Requirements
 

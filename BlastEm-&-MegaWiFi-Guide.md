@@ -39,3 +39,7 @@ You will see "Timestamp Sync" messages being generated which is an indication th
 ```sh
 $ sendmidi dev "MegaDriveLink" on 60 127
 ```
+
+You should hear a note coming from BlastEm!
+
+<img src="https://github.com/rhargreaves/mega-drive-midi-interface/raw/master/docs/blastem_note.png" width="600" />

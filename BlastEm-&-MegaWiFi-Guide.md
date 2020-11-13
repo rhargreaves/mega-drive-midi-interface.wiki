@@ -23,8 +23,10 @@
 7. Create a new directory entry using the "+" button and configure it accordingly:
 
 * Name = MegaDrive
-* Host = 127.0.0.1
+* Host = 127.0.0.1 
 * Port = 5006
+
+*Note: If you are fortunate to actually have a physical MegaWiFi device, you can change out the 127.0.0.1 host IP for the IP that your device has.*
 
 8. Tick the new directory entry and click "Connect". BlastEm should report that an Apple MIDI session has been established:
 

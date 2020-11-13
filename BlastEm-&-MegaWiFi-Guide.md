@@ -22,4 +22,13 @@
 * Port = 5004
 * Enabled = ticked
 
-7.
+7. Create a new directory entry using the "+" button and configure it accordingly:
+
+* Name = MegaDrive
+* Host = 127.0.0.1
+* Port = 5006
+
+8. Tick the new directory entry and click "Connect". BlastEm should report that an Apple MIDI session has been established:
+
+<img src="https://github.com/rhargreaves/mega-drive-midi-interface/raw/master/docs/blastem_est.png" width="600" />
+ 

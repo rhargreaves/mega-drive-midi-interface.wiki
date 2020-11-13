@@ -1,15 +1,30 @@
+You can use the interface with either physical hardware, or using a suitable emulator:
+
+# Physical Hardware
+
 ## Hardware Requirements
 
-- SEGA Mega Drive/Genesis Console
-- Either:
+### Console
+  * SEGA Mega Drive or Genesis (PAL or NTSC)
 
-  - Mega EverDrive X7 or PRO
-  - USB cable for connecting your PC to the EverDrive X7 or PRO
+### Connectivity
 
-  Or:
+There are three main options:
 
-  - Generic flash cart for loading the ROM
-  - USB serial cable for connectivity into Controller Port 2, [based on these specifications](https://github.com/rhargreaves/mega-drive-serial-port#hardware)
+**EverDrive USB**
+
+* Mega EverDrive X7 or PRO flash cart
+* USB cable from cart to PC
+
+**Controller Port Serial Connection**
+
+* Any flash cart (EverDrive PRO, X7, X5, X3, clone etc)
+* Serial cable to controller port (port 2) [based on these specifications](https://github.com/rhargreaves/mega-drive-serial-port#hardware) 
+
+**MegaWiFi**
+
+* [MegaWiFi cartridge](https://github.com/doragasu/mw)
+* Apple MIDI / RTP-MIDI setup on macOS or compatible
 
 ### EverDrive USB Recommended
 
@@ -32,6 +47,9 @@ This method requires data to be sent to the EverDrive in a specific format so th
 
 At some point I hope to come up with a more generic way to solve this problem.
 
-## Download
+
+# Emulation
+
+# Download
 
 You can download pre-built ROMs from [releases](https://github.com/rhargreaves/mega-drive-midi-interface/releases).

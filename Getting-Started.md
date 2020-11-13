@@ -26,11 +26,9 @@ There are three main options:
 * [MegaWiFi cartridge](https://github.com/doragasu/mw)
 * Apple MIDI / RTP-MIDI setup on macOS or compatible
 
-### EverDrive USB Recommended
+### EverDrive X7 USB Recommended
 
-Whilst connectivity via the controller port might be fine for simple use cases, the controller port's relatively slow speed makes it unsuitable for playback of busy MIDI sequences. EverDrive USB connectivity is the recommended option for these cases.
-
-The EverDrive's LED will also blink when MIDI data is received.
+Whilst connectivity via the controller port might be fine for simple use cases, the controller port's relatively slow speed makes it unsuitable for playback of busy MIDI sequences. MegaWiFi support is relatively new and not throughly tested. EverDrive PRO works but requires a special build of the Hairless MIDI<->Serial Bridge due to the USB interface that it uses. Therefore, EverDrive X7 USB connectivity is the recommended option at present!
 
 ## Software Requirements
 
@@ -47,8 +45,16 @@ This method requires data to be sent to the EverDrive in a specific format so th
 
 At some point I hope to come up with a more generic way to solve this problem.
 
+### MegaWiFi
+
+Unfortunately I do not own a MegaWiFi cartridge so cannot test this. I implemented support for MegaWiFi primarily as a way to run the interface locally in an emulator. If you own a MegaWiFi cartridge, I imagine you probably know what you are doing as so much as how to setup WiFI connectivity. To actually send MIDI data to the ROM, follow the instructions for using BlastEm's MegaWiFi support and replace the localhost IP address with the device's actual IP accordingly. It might work! 🤞 (and I'd be very interested to know either way!)
 
 # Emulation
+
+## Requirements
+
+* [BlastEm nightly build](https://www.retrodev.com/blastem/) (or a version later than 0.6.2). Unfortunately the current release does not support UDP over MegaWiFi which the interface requires, so I had to use the nightly Windows version. If you're using Linux/macOS, this version seems to work fine in Wine.
+* Apple MIDI / RTP-MIDI setup on macOS or compatible
 
 # Download
 

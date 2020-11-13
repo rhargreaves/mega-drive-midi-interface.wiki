@@ -31,4 +31,11 @@
 8. Tick the new directory entry and click "Connect". BlastEm should report that an Apple MIDI session has been established:
 
 <img src="https://github.com/rhargreaves/mega-drive-midi-interface/raw/master/docs/blastem_est.png" width="600" />
- 
+
+You will see "Timestamp Sync" messages being generated which is an indication that the interface is receiving session "keep-alives" and sending back acknowledgements. If these stop, it's an indication that something's gone wrong!
+
+9. Send a note on event to test the connection by using a tool like `sendmidi`:
+
+```sh
+$ sendmidi dev "MegaDriveLink" on 60 127
+```

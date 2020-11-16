@@ -54,7 +54,7 @@ Unfortunately I do not own a MegaWiFi cartridge so cannot test this. I implement
 ## Requirements
 
 * [BlastEm nightly build](https://www.retrodev.com/blastem/) (or a version later than 0.6.2). Unfortunately the current release does not support UDP over MegaWiFi which the interface requires so you'll need to use a nightly build. I've tested against the Windows & macOS nightly builds. If you're using Linux/macOS, the Windows version also seems to work fine in Wine.
-* Apple MIDI / RTP-MIDI setup on macOS or compatible
+* Apple MIDI / RTP-MIDI setup on macOS or compatible ([rtpMIDI](https://www.tobias-erichsen.de/software/rtpmidi.html) works for Windows)
 
 # Download
 

@@ -6,7 +6,7 @@ The following MIDI events are supported:
 - Pitch Bend
 - Program Change (selects FM preset or PSG envelope)
 - Universal SysEx Messages
-- Reset
+- Reset (resets all parameters)
 
 ### Common MIDI CCs
 

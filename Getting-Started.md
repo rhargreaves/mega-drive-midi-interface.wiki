@@ -1,8 +1,8 @@
-You can use the interface with either physical hardware, or using a suitable emulator:
+You can use the interface with either hardware, or using a suitable emulator:
 
-# Physical Hardware
+# Hardware
 
-## Hardware Requirements
+## Requirements
 
 ### Console
   * SEGA Mega Drive or Genesis (PAL or NTSC)
@@ -26,9 +26,9 @@ There are three main options:
 * [MegaWiFi cartridge](https://github.com/doragasu/mw)
 * Apple MIDI / RTP-MIDI setup on macOS or compatible
 
-### EverDrive X7 USB Recommended
+### Recommendation: EverDrive X7 USB
 
-Whilst connectivity via the controller port might be fine for simple use cases, the controller port's relatively slow speed makes it unsuitable for playback of busy MIDI sequences. MegaWiFi support is relatively new and not throughly tested. EverDrive PRO works but requires a special build of the Hairless MIDI<->Serial Bridge due to the USB interface that it uses. Therefore, EverDrive X7 USB connectivity is the recommended option at present!
+Whilst connectivity via the controller port might be fine for simple use cases, the controller port's relatively slow speed makes it unsuitable for playback of busy MIDI sequences. MegaWiFi support is relatively new and not throughly tested. EverDrive PRO works but requires a special build of the Hairless MIDI<->Serial Bridge due to the USB interface that it uses.
 
 ## Software Requirements
 

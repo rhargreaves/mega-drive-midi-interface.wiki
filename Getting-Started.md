@@ -11,17 +11,17 @@ You can use the interface with either hardware, or using a suitable emulator:
 
 There are three main options:
 
-**EverDrive USB**
+**1. EverDrive USB**
 
 * Mega EverDrive X7 or PRO flash cart
 * USB cable from cart to PC
 
-**Controller Port Serial Connection**
+**2. Controller Port Serial Connection**
 
 * Any flash cart (EverDrive PRO, X7, X5, X3, clone etc)
 * Serial cable to controller port (port 2) [based on these specifications](https://github.com/rhargreaves/mega-drive-serial-port#hardware) 
 
-**MegaWiFi**
+**3. MegaWiFi**
 
 * [MegaWiFi cartridge](https://github.com/doragasu/mw)
 * Apple MIDI / RTP-MIDI setup on macOS or compatible

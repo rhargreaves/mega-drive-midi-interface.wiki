@@ -1,3 +1,10 @@
+You can [re-configure the MIDI mappings](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/Configuration-&-Advanced-Operations) 
+manually by sending the appropriate SysEx messages.
+
+## Auto (default)
+
+The interface starts in static mode, but a General MIDI reset will switch the mapping to dynamic mode. 
+
 ## Static
 
 By default, MIDI channels are assigned in a static, one-to-one arrangement to FM or PSG channels as follows:
@@ -7,8 +14,6 @@ By default, MIDI channels are assigned in a static, one-to-one arrangement to FM
 | 1 - 6    | YM2612 FM Channels 1 - 6    |
 | 7 - 9    | PSG Square Wave Tones 1 - 3 |
 | 10       | PSG Noise Channel           |
-
-You can [re-configure the MIDI mappings](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/Configuration-&-Advanced-Operations) by sending the appropriate SysEx message.
 
 ## Dynamic
 

@@ -58,7 +58,14 @@ Unfortunately I do not own a MegaWiFi cartridge so cannot test this. I implement
 
 # Demo Mode
 
-From v1.12 upwards there is a demo mode which can be activated by pressing A whilst the interface is awaiting MIDI input. In this mode, the interface will play a note repeatedly until the console is reset. Pressing UP on controller 1 will raise the pitch, and DOWN will lower the pitch.
+From v1.12 upwards there is a demo mode which can be activated by pressing A whilst the interface is awaiting MIDI input. In this mode, the interface will play a note repeatedly until the console is reset.
+
+Controls (controller 1):
+
+* Up = Raise the pitch one semitone
+* Down = Lower the pitch one semitone
+* Left = Decrement the MIDI program number
+* Right = Increment the MIDI program number
 
 # Download
 

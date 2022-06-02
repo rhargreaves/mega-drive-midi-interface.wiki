@@ -7,7 +7,7 @@ This repo contains a number of scripts to make it easier to use the interface:
 
 ## MIDI Commands
 
-The [`utils/midi`] folder contains a number of scripts which automate the sending of CCs and SysEx messages to the interface.
+The [`utils/midi`](https://github.com/rhargreaves/mega-drive-midi-interface/tree/main/utils/midi) folder contains a number of scripts which automate the sending of CCs and SysEx messages to the interface.
 
 Requirements:
 

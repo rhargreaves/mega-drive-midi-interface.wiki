@@ -1,7 +1,3 @@
-# Download
-
-You can download pre-built ROMs from [releases](https://github.com/rhargreaves/mega-drive-midi-interface/releases).
-
 # Hardware
 
 You can use the interface with either hardware, or using a suitable emulator.
@@ -57,6 +53,10 @@ This repo contains a number of scripts to help automate configuration of the Meg
 ### MegaWiFi
 
 Unfortunately I do not own a MegaWiFi cartridge so cannot test this. I implemented support for MegaWiFi primarily as a way to run the interface locally in an emulator. If you own a MegaWiFi cartridge, I imagine you probably know what you are doing as so much as how to setup WiFI connectivity. To actually send MIDI data to the ROM, follow the instructions for using BlastEm's MegaWiFi support and replace the localhost IP address with the device's actual IP accordingly. It might work! 🤞 (and I'd be very interested to know either way!)
+
+# Download
+
+You can download pre-built ROMs from [releases](https://github.com/rhargreaves/mega-drive-midi-interface/releases).
 
 # Emulation
 

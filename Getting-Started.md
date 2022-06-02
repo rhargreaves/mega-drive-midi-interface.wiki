@@ -1,6 +1,6 @@
-# Hardware
+You can use the interface with either hardware, or using a suitable emulator:
 
-You can use the interface with either hardware, or using a suitable emulator.
+# Hardware
 
 ## Requirements
 

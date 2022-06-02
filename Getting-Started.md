@@ -48,7 +48,7 @@ This method requires data to be sent to the EverDrive in a specific format so th
 
 ## Utilities
 
-This repo contains a number of scripts to help automate configuration of the Mega Drive MIDI interface. Check out the [utils](utils) folder for more info.
+This repo contains a number of scripts to help automate configuration of the Mega Drive MIDI interface. Check out the [Utilities](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/Utilities) page for more info.
 
 ### MegaWiFi
 

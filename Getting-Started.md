@@ -1,6 +1,10 @@
-You can use the interface with either hardware, or using a suitable emulator:
+# Download
+
+You can download pre-built ROMs from [releases](https://github.com/rhargreaves/mega-drive-midi-interface/releases).
 
 # Hardware
+
+You can use the interface with either hardware, or using a suitable emulator.
 
 ## Requirements
 
@@ -73,7 +77,3 @@ Controls (controller 1):
 * Down = Lower the pitch one semitone
 * Left = Decrement the MIDI program number
 * Right = Increment the MIDI program number
-
-# Download
-
-You can download pre-built ROMs from [releases](https://github.com/rhargreaves/mega-drive-midi-interface/releases).

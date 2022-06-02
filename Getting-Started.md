@@ -46,6 +46,10 @@ This method requires data to be sent to the EverDrive in a specific format so th
 * [Fork of Hairless MIDI<->Serial Bridge](https://github.com/rhargreaves/hairless-midiserial) that supports the use of an "EverDrive PRO mode" (Windows, macOS & Linux). [macOS build is available](https://github.com/rhargreaves/hairless-midiserial/releases/tag/v0.5.1) with other operating systems requiring building from source.
 * [Fork of ttymidi](https://github.com/rhargreaves/ttymidi-mega-drive-midi-interface) (thanks [jaffa225](https://github.com/jaffa225)!). Use the `-m` or `--megaeverdrivepro` option to support the Mega EverDrive PRO header format.
 
+## Utilities
+
+This repo contains a number of scripts to help automate configuration of the Mega Drive MIDI interface. Check out the [utils](utils) folder for more info.
+
 ### MegaWiFi
 
 Unfortunately I do not own a MegaWiFi cartridge so cannot test this. I implemented support for MegaWiFi primarily as a way to run the interface locally in an emulator. If you own a MegaWiFi cartridge, I imagine you probably know what you are doing as so much as how to setup WiFI connectivity. To actually send MIDI data to the ROM, follow the instructions for using BlastEm's MegaWiFi support and replace the localhost IP address with the device's actual IP accordingly. It might work! 🤞 (and I'd be very interested to know either way!)

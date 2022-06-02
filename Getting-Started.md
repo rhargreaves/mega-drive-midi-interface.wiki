@@ -61,6 +61,8 @@ Unfortunately I do not own a MegaWiFi cartridge so cannot test this. I implement
 * [BlastEm nightly build](https://www.retrodev.com/blastem/) (or a version later than 0.6.2). Unfortunately the current release does not support UDP over MegaWiFi which the interface requires so you'll need to use a nightly build. I've tested against the Windows & macOS nightly builds. If you're using Linux/macOS, the Windows version also seems to work fine in Wine.
 * Apple MIDI / RTP-MIDI setup on macOS or compatible ([rtpMIDI](https://www.tobias-erichsen.de/software/rtpmidi.html) works for Windows)
 
+Check the [guide](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/BlastEm-&-MegaWiFi-Guide) for more information.
+
 # Demo Mode
 
 From v1.12 upwards there is a demo mode which can be activated by pressing A whilst the interface is awaiting MIDI input. In this mode, the interface will play a note repeatedly until the console is reset.

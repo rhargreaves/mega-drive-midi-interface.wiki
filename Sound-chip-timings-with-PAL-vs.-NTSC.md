@@ -2,7 +2,7 @@
 
 Mega Drive/Genesis systems have different oscillators depending on the region the hardware was manufactured for. The clocks for the sound chips are derived from the oscillator by dividing the master clock by some factor. This means that clocks for the sound chips differ by the manufactured region.
 
-| System | Oscillator (`O`) | Motorola 68000 &<br>YM2612 (`O/7`)    | Z80 & PSG (`O/15`) |
+| System | Oscillator (`Ø`) | Motorola 68000 &<br>YM2612 (`Ø/7`)    | Z80 & PSG (`Ø/15`) |
 | ------ | -------------- | --------------------------------- | ---------------- |
 | PAL    | 53.203424 MHz  | 7.60048914 MHz                    | 3.54689493 MHz  |
 | NTSC   | 53.693175 MHz  | 7.67045357 MHz                    | 3.57954500 MHz  | 

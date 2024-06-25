@@ -1,0 +1,1 @@
+The interface allows you to make use of the YM2612's special mode feature, which allows you to modify the frequencies and octaves for each of the operators of Ch. 3 independently. 

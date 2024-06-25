@@ -14,6 +14,7 @@ By default, MIDI channels are assigned in a static, one-to-one arrangement to FM
 | 1 - 6    | YM2612 FM Channels 1 - 6    |
 | 7 - 9    | PSG Square Wave Tones 1 - 3 |
 | 10       | PSG Noise Channel           |
+| 11 - 13  | FM Ch. 3 Special Mode Operator Pitches  |
 
 ## Dynamic
 
@@ -28,10 +29,12 @@ The following rules are used to determine which device channel receives the MIDI
    - Program
    - Volume
    - Pan
+
+Note that in dynamic mode, you will be unable to set operator pitches using MIDI channels when FM Ch. 3 special mode is enabled.
    
 ### Polyphonic
 
-When polyphonic mode is enabled (CC 80), dynamic mapping mode is enabled and MIDI channel 1 is mapped to FM channels 1-6. This allows for polyphony within a single MIDI channel. In addition, any FM parameter change made will be sent to all FM channels. If all channels are busy, the note on event is dropped.
+When polyphonic mode is enabled (CC 84), dynamic mapping mode is enabled and MIDI channel 1 is mapped to FM channels 1-6. This allows for polyphony within a single MIDI channel. In addition, any FM parameter change made will be sent to all FM channels. If all channels are busy, the note on event is dropped.
 
 ### Device Select (CC 86)
 

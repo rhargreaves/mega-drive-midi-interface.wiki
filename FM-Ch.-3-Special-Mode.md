@@ -2,7 +2,7 @@ The interface allows you to make use of the YM2612's Special Mode feature, which
 
 ## Enabling
 
-Enable Special Mode by sending any value between 64 and 127 to CC 80.
+Enable Special Mode by sending any value between 64 and 127 to CC 80 (any MIDI channel)
 
 ## Channel Mapping
 

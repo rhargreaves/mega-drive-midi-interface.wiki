@@ -11,7 +11,7 @@ By default, MIDI channels are assigned in a static, one-to-one arrangement to FM
 
 | Channels | Assignment                  |
 | -------- | --------------------------- |
-| 1 - 6    | YM2612 FM Channels 1 - 6    |
+| 1 - 6    | FM Channels 1 - 6    |
 | 7 - 9    | PSG Square Wave Tones 1 - 3 |
 | 10       | PSG Noise Channel           |
 | 11 - 13  | FM Ch. 3 Special Mode Operator Pitches  |

@@ -17,3 +17,7 @@ The Note On events sent to MIDI channels 11-13 are only used to set the pitch an
 The velocity of Note On events for MIDI channels 11-13 are now applied to the respective operators of Ch. 3. The velocity is only applied to operators which are designated output operators according to the algorithm in use. This prevents velocity from fundamentally changing the sound, rather than just the volume.
 
 The volumes of the MIDI channels 11-13 are ignored. Only velocity of the Note On events are taken into consideration.
+
+## Pitch Bend
+
+Pitch Bend events sent to MIDI channels 11-13 are currently ignored. This may change in a future release.

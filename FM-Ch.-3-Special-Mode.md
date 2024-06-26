@@ -11,4 +11,4 @@ By default, you can then use MIDI channels 11 - 13 to set the pitch of operators
 
 ## Velocity & Channel Volume
 
-The velocities of the Note On event sent to channels 11 - 13 are currently ignored. Support will be forthcoming.
+The velocity of Note On events for MIDI channels 11-13 are now applied to the respective operators of Ch. 3. The velocity is only applied to operators which are designated output operators according to the algorithm in use. This prevents velocity from fundamentally changing the sound, rather than just the volume.

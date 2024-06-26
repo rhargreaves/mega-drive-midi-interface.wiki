@@ -9,7 +9,7 @@ Enable Special Mode by sending any value between 64 and 127 to CC 80 (any MIDI c
 By default, you can then use MIDI channels 11 - 13 to set the pitch of operators 1 - 3 by sending a Note On event with the specified pitch. The fourth operator's pitch will be controlled by MIDI channel 3.  You are also able to [re-map MIDI channels](Configuration-&-Advanced-Operations) as necessary.
 
 
-## Velocity & Channel Volume
+## Note On Velocity & Channel Volume
 
 The velocity of Note On events for MIDI channels 11-13 are now applied to the respective operators of Ch. 3. The velocity is only applied to operators which are designated output operators according to the algorithm in use. This prevents velocity from fundamentally changing the sound, rather than just the volume.
 

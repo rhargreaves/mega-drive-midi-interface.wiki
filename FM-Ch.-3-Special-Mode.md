@@ -11,4 +11,4 @@ By default, you can then use MIDI channels 11 - 13 to set the pitch of operators
 
 ## Velocity & Channel Volume
 
-The velocities of the Note On event sent to channels 11 - 13 will be used to set the Total Level of each respective operator. Channel volume (as set via CC 7) is ignored for channels 11 - 13, and the volume of channel 3 is not considered when setting the Total Level of operators 1 - 3.
+The velocities of the Note On event sent to channels 11 - 13 are currently ignored. Support will be forthcoming.

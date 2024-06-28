@@ -20,4 +20,4 @@ The volumes of the MIDI channels 11-13 are ignored. Only velocity of the Note On
 
 ## Pitch Bend
 
-Pitch Bend events sent to MIDI channels 11-13 are currently ignored. This may change in a future release.
+Pitch Bend events sent to MIDI channels 11-13 will alter the frequency of the underlying operators respectively.

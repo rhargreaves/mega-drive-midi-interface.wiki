@@ -3,7 +3,7 @@
 The following MIDI events are supported:
 
 - Note On/Off
-- Pitch Bend
+- Pitch Bend (+/- 2 st)
 - Program Change (selects FM preset or PSG envelope)
 - Universal SysEx Messages
 - Reset (resets all parameters)

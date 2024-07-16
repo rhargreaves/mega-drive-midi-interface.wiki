@@ -44,8 +44,10 @@ You'll need a **MIDI to Serial virtual device**:
 
 This method requires data to be sent to the EverDrive in a specific format so that it can be received by the interface. There are again a few options depending on your OS:
 
-* [Fork of Hairless MIDI<->Serial Bridge](https://github.com/rhargreaves/hairless-midiserial) that supports the use of an "EverDrive PRO mode" (Windows, macOS & Linux). [macOS build is available](https://github.com/rhargreaves/hairless-midiserial/releases/tag/v0.5.1) with other operating systems requiring building from source.
+* [Fork of serialmidi](https://github.com/rhargreaves/serialmidi) that supports the use of an "EverDrive PRO mode" (Windows, macOS & Linux)
 * [Fork of ttymidi](https://github.com/rhargreaves/ttymidi-mega-drive-midi-interface) (thanks [jaffa225](https://github.com/jaffa225)!). Use the `-m` or `--megaeverdrivepro` option to support the Mega EverDrive PRO header format.
+* [Fork of Hairless MIDI<->Serial Bridge](https://github.com/rhargreaves/hairless-midiserial) that supports the use of an "EverDrive PRO mode" (Windows, Intel macOS & Linux). [macOS build is available](https://github.com/rhargreaves/hairless-midiserial/releases/tag/v0.5.1) with other operating systems requiring building from source.
+
 
 ## Utilities
 

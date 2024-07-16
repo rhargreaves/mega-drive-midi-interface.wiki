@@ -38,7 +38,7 @@ You'll need a **MIDI to Serial virtual device**:
 
 * [serialmidi](https://github.com/raspy135/serialmidi) (Windows, macOS & Linux). You may also need a **MIDI loop device** (so software running on the same PC as the USB connection can use the MIDI interface). In macOS this is possible via the use of a ["IAC Device Bus" creatable from the Audio MIDI Setup utility](https://help.ableton.com/hc/en-us/articles/209774225-Using-virtual-MIDI-buses).
 * [ttymidi](https://github.com/cjbarnes18/ttymidi) (Linux)
-* [Hairless MIDI<->Serial Bridge](http://projectgus.github.io/hairless-midiserial/) (Windows, macOS & Linux). Similar to serial midi, but older and with a GUI. It is no longer in development.
+* [Hairless MIDI<->Serial Bridge](http://projectgus.github.io/hairless-midiserial/) (Windows, macOS & Linux). Similar to _serialmidi_, but older and with a GUI. It is no longer in development.
 
 ### EverDrive PRO USB
 

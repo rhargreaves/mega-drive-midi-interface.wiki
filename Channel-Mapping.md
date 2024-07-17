@@ -16,6 +16,8 @@ By default, MIDI channels are assigned in a static, one-to-one arrangement to FM
 | 10       | PSG Noise Channel           |
 | 11 - 13  | FM Ch. 3 Special Mode Operator Pitches  |
 
+Each channel implements a _last note played_ note priority algorithm; keeping track of up to 10 concurrent notes. Additional notes are dropped. Take special care to ensure `note off` events are sent to the interface to release notes to prevent channels from jamming up.
+
 ## Dynamic
 
 When dynamic mapping mode is enabled (SysEx `00 22 77 03 01`), MIDI channel note-on/off events are dynamically routed to free FM and PSG channels. That is, MIDI channels no-longer map directly onto device channels but are virtualised and note-on/off events and MIDI program data is set on the next available channel. This mode is best suited for playback of General MIDI files and makes full use of available YM2612/PSG capacity.

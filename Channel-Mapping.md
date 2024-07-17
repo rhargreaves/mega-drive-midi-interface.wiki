@@ -16,7 +16,7 @@ By default, MIDI channels are assigned in a static, one-to-one arrangement to FM
 | 10       | PSG Noise Channel           |
 | 11 - 13  | FM Ch. 3 Special Mode Operator Pitches  |
 
-Each channel implements a _last note played_ note priority algorithm; keeping track of up to 10 concurrent notes. Additional notes are dropped. Take special care to ensure `note off` events are sent to the interface to release notes to prevent channels from jamming up.
+Each channel implements a _last note played_ note priority algorithm; keeping track of up to 10 concurrent notes. Additional notes are dropped. Take special care to ensure _note off_ events are sent to the interface to release notes to prevent channels from jamming up.
 
 ## Dynamic
 

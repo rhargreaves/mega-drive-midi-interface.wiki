@@ -1,4 +1,4 @@
-### Events
+## Events
 
 The following MIDI events are supported:
 
@@ -8,7 +8,7 @@ The following MIDI events are supported:
 - Universal SysEx Messages
 - Reset (resets all parameters)
 
-### Common MIDI CCs
+## Control Changes (CCs)
 
 These are supported across FM and PSG channels:
 

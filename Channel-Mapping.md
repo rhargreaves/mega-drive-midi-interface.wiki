@@ -32,7 +32,9 @@ The following rules are used to determine which device channel receives the MIDI
    - Volume
    - Pan
 
-Note that in dynamic mode, you will be unable to set operator pitches using MIDI channels when FM Ch. 3 special mode is enabled.
+The following features are unavailable in dynamic mode: 
+- Ch. 3 "Special Mode" individual operator pitch
+- Portamento 
    
 ### Polyphonic
 

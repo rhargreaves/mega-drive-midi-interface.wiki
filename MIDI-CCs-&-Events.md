@@ -5,7 +5,7 @@ The following MIDI events are supported:
 - Note On/Off
 - Pitch Bend (±2st)
 - Program Change (selects FM preset or PSG envelope)
-- Universal SysEx Messages
+- Universal SysEx Messages (see [Configuration & Advanced Operations](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/Configuration-&-Advanced-Operations))
 - Reset (resets all parameters)
 
 # Control Changes (CCs)

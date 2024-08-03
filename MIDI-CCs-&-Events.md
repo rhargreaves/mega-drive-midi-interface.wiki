@@ -57,9 +57,9 @@ _Range determines how the possible 128 MIDI values are divided to give the respe
 | Detune (DT1)                 | 24          | 25          | 26          | 27          | 8     |
 | Rate Scaling (RS)            | 39          | 40          | 41          | 42          | 4     |
 | Attack Rate (AR)             | 43          | 44          | 45          | 46          | 32    |
-| First Decay Rate (D1R)       | 47          | 48          | 49          | 50          | 32    |
-| Second Decay Rate (D2R)      | 51          | 52          | 53          | 54          | 16    |
-| Secondary Amplitude (D1L/SL) | 55          | 56          | 57          | 58          | 16    |
+| Decay Rate (DR)              | 47          | 48          | 49          | 50          | 32    |
+| Sustain Rate (SR)            | 51          | 52          | 53          | 54          | 16    |
+| Sustain Level (SL)           | 55          | 56          | 57          | 58          | 16    |
 | Release Rate (RR)            | 59          | 60          | 61          | 62          | 16    |
 | Amplitude Modulation (AM)    | 70          | 71          | 72          | 73          | 2     |
 | SSG-EG                       | 90          | 91          | 92          | 93          | 16    |

@@ -51,6 +51,8 @@ typedef struct Operator {
 
 Note the fields whose values are ignored. These are determined by whatever note is played, and the MIDI pan value of each channel.
 
+Pay also close attention to the order of the operators. They are defined in sequential order (1, 2, 3, 4), rather than register order (1, 3, 2, 4). Check out the [algorithm diagrams](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/FM-Algorithms) as these use the same order.
+
 ### Percussive Presets
 
 These are defined in a similar way to `FmChannel` but have an additional `key` value, which is the MIDI pitch value that the preset should be played with when the note/key is triggered.

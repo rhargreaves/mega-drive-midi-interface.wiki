@@ -26,11 +26,11 @@ The structure of `FmChannel` is as follows:
 typedef struct FmChannel {
     u8 algorithm;
     u8 feedback;
-    u8 stereo;       // ignored in presets - set to 0
+    u8 stereo;       // ignored in presets - set to anything
     u8 ams;
     u8 fms;
-    u8 octave;       // ignored in presets - set to 0
-    u16 freqNumber;  // ignored in presets - set to 0
+    u8 octave;       // ignored in presets - set to anything
+    u16 freqNumber;  // ignored in presets - set to anything
     Operator operators[4];
 } FmChannel;
 

@@ -54,12 +54,12 @@ _Range determines how the possible 128 MIDI values are divided to give the respe
 | ---------------------------- | ----------- | ----------- | ----------- | ----------- | ----- |
 | Total Level (TL)             | 16          | 17          | 18          | 19          | 128   |
 | Multiple (MUL)               | 20          | 21          | 22          | 23          | 16    |
-| Detune (DT1)                 | 24          | 25          | 26          | 27          | 8     |
+| Detune (DT/DT1)              | 24          | 25          | 26          | 27          | 8     |
 | Rate Scaling (RS)            | 39          | 40          | 41          | 42          | 4     |
 | Attack Rate (AR)             | 43          | 44          | 45          | 46          | 32    |
-| Decay Rate (DR)              | 47          | 48          | 49          | 50          | 32    |
-| Sustain Rate (SR)            | 51          | 52          | 53          | 54          | 16    |
-| Sustain Level (SL)           | 55          | 56          | 57          | 58          | 16    |
+| Decay Rate (DR/D1R)          | 47          | 48          | 49          | 50          | 32    |
+| Sustain Rate (SR/D2R)        | 51          | 52          | 53          | 54          | 16    |
+| Sustain Level (SL/D1L)       | 55          | 56          | 57          | 58          | 16    |
 | Release Rate (RR)            | 59          | 60          | 61          | 62          | 16    |
 | Amplitude Modulation (AM)    | 70          | 71          | 72          | 73          | 2     |
 | SSG-EG                       | 90          | 91          | 92          | 93          | 16    |

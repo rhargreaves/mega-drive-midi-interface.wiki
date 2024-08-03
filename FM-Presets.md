@@ -39,10 +39,10 @@ typedef struct Operator {
     u8 detune;
     u8 attackRate;
     u8 rateScaling;
-    u8 firstDecayRate;
+    u8 decayRate;
     u8 amplitudeModulation;
-    u8 secondaryAmplitude;
-    u8 secondaryDecayRate;
+    u8 sustainLevel;
+    u8 sustainRate;
     u8 releaseRate;
     u8 totalLevel;
     u8 ssgEg;

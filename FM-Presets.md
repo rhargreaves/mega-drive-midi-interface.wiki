@@ -1,8 +1,6 @@
-## FM Presets
-
 There are 128 presets, roughly in line with the General MIDI spec. They are based on [Wohlstand's XG bank from libOPNMIDI](https://github.com/Wohlstand/libOPNMIDI/blob/master/fm_banks/xg.wopn). The interface defaults all FM channels to instrument 0 (Grand Piano) on start-up.
 
-### Changing Presets
+## Changing Presets
 
 Sending a MIDI program change (0xC) message will select a pre-defined FM preset. 
 

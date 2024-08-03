@@ -6,8 +6,6 @@ There are 128 presets, roughly in line with the General MIDI spec. They are base
 
 Sending a MIDI program change (0xC) message will select a pre-defined FM preset. 
 
-### Percussive Presets
-
 If MIDI channel 10 is mapped to an FM channel, the interface will make use of a separate bank of percussion instruments. By default, MIDI channel 10 is set to the PSG noise channel. To map MIDI channel 10 to FM channel 6 (for example), use the SysEx sequence `00 22 77 00 09 05`.
 
 ## Defining Presets
@@ -54,3 +52,29 @@ typedef struct Operator {
 ```
 
 Note the fields whose values are ignored. These are determined by whatever note is played, and the MIDI pan value of each channel.
+
+### Percussive Presets
+
+These are defined in a similar way to `FmChannel` but have an additional `key` value, which is the MIDI pitch value that the preset should be played with when the note/key is triggered.
+
+```c
+static const PercussionPreset P_BANK_0_INST_30_CASTANETS = 
+    { { 4, 3, 3, 0, 0, 0, 0, { 
+        { 9, 0, 31, 0, 11, 0, 15, 0, 15, 23, 0 }, 
+        { 4, 0, 31, 2, 20, 0, 15, 0, 15, 13, 0 },
+        { 1, 0, 31, 0, 19, 0, 15, 0, 15, 15, 0 }, 
+        { 2, 0, 31, 2, 20, 0, 15, 0, 15, 13, 0 } } },
+      62 // MIDI pitch 
+    };
+
+```
+
+The structure of `PercussionPreset` is defined as:
+
+```c
+typedef struct PercussionPreset {
+    FmChannel channel;
+    u8 key;
+} PercussionPreset;
+```
+

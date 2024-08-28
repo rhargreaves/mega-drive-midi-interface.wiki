@@ -69,14 +69,14 @@ _Range determines how the possible 128 MIDI values are divided to give the respe
 | Effect                   | CC Values |
 | ------------------------ | --------- |
 | Off                      | 0 - 63    |
-| Pattern 1                | 64 - 71   |
-| Pattern 2                | 72 - 79   |
-| Pattern 3                | 80 - 87   |
-| Pattern 4                | 88 - 95   |
-| Pattern 5                | 96 - 103  |
-| Pattern 6                | 104 - 111 |
-| Pattern 7                | 112 - 119 |
-| Pattern 8                | 120 - 127 |
+| Envelope 1                | 64 - 71   |
+| Envelope 2                | 72 - 79   |
+| Envelope 3                | 80 - 87   |
+| Envelope 4                | 88 - 95   |
+| Envelope 5                | 96 - 103  |
+| Envelope 6                | 104 - 111 |
+| Envelope 7                | 112 - 119 |
+| Envelope 8                | 120 - 127 |
 
 See the Plutiedev site for a [description of the SSG-EG register](https://plutiedev.com/ym2612-registers#reg-90). 
 

@@ -64,7 +64,7 @@ _Range determines how the possible 128 MIDI values are divided to give the respe
 | Amplitude Modulation (AM)    | 70          | 71          | 72          | 73          | 2     |
 | SSG-EG*                      | 90          | 91          | 92          | 93          | 16    |
 
-### SSG-EG Values 
+### SSG-EG
 
 | Effect                   | CC Values |
 | ------------------------ | --------- |

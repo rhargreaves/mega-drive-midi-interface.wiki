@@ -62,4 +62,24 @@ _Range determines how the possible 128 MIDI values are divided to give the respe
 | Sustain Level (SL/D1L)       | 55          | 56          | 57          | 58          | 16    |
 | Release Rate (RR)            | 59          | 60          | 61          | 62          | 16    |
 | Amplitude Modulation (AM)    | 70          | 71          | 72          | 73          | 2     |
-| SSG-EG                       | 90          | 91          | 92          | 93          | 16    |
+| SSG-EG*                      | 90          | 91          | 92          | 93          | 16    |
+
+### SSG-EG Values 
+
+| Effect                   | CC Values |
+| ------------------------ | --------- |
+| Off                      | 0 - 63    |
+| Pattern 1                | 64 - 71   |
+| Pattern 2                | 72 - 79   |
+| Pattern 3                | 80 - 87   |
+| Pattern 4                | 88 - 95   |
+| Pattern 5                | 96 - 103  |
+| Pattern 6                | 104 - 111 |
+| Pattern 7                | 112 - 119 |
+| Pattern 8                | 120 - 127 |
+
+See the Plutiedev site for a [description of the SSG-EG register](https://plutiedev.com/ym2612-registers#reg-90). 
+
+> [!WARNING]
+> The values as defined above differ from that of GenMDM, which instead [maps the above values across 0 to 63](https://chipmusic.org/forums/post/264746/#p264746) instead of 0 to 127 as above.
+

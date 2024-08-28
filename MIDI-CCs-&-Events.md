@@ -81,5 +81,5 @@ See the Plutiedev site for a [description of the SSG-EG register](https://plutie
 | Envelope 8                | 120 - 127 |
 
 > [!WARNING]
-> GenMDM's behaviour differs from the above, [mapping the above values across 0 to 63](https://chipmusic.org/forums/post/264746/#p264746) instead of 0 to 127.
+> GenMDM's behaviour differs from the above, [mapping the values across 0 to 63](https://chipmusic.org/forums/post/264746/#p264746) instead of 0 to 127.
 

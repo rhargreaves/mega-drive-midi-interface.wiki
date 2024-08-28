@@ -66,6 +66,8 @@ _Range determines how the possible 128 MIDI values are divided to give the respe
 
 ### SSG-EG
 
+See the Plutiedev site for a [description of the SSG-EG register](https://plutiedev.com/ym2612-registers#reg-90). 
+
 | Effect                   | CC Values |
 | ------------------------ | --------- |
 | Off                      | 0 - 63    |
@@ -77,8 +79,6 @@ _Range determines how the possible 128 MIDI values are divided to give the respe
 | Envelope 6                | 104 - 111 |
 | Envelope 7                | 112 - 119 |
 | Envelope 8                | 120 - 127 |
-
-See the Plutiedev site for a [description of the SSG-EG register](https://plutiedev.com/ym2612-registers#reg-90). 
 
 > [!WARNING]
 > The values as defined above differ from that of GenMDM, which instead [maps the above values across 0 to 63](https://chipmusic.org/forums/post/264746/#p264746) instead of 0 to 127 as above.

@@ -13,6 +13,6 @@ Output operators are coloured blue. Operator 1 can also feedback into itself (se
 
 ### Algorithm shape confusion
 
-Documentation on the YM2612 frequently muddles the second and third operators of algorithms 0-4 and 6. This is likely due to the original SEGA documentation incorrectly labelling the operators, as accessed via their respective registers, in sequential order, rather than 1st, 3rd, 2nd, 4th which is how the registers are ordered. This project follows the corrected register order and keeps the original algorithm shapes. 
+Documentation on the YM2612 frequently muddles the second and third operators of algorithms 0-4 and 6. This is likely due to the original SEGA documentation incorrectly labelling the operators, as accessed via their respective registers, in sequential order, rather than 1st, 3rd, 2nd, 4th which is how the registers are ordered. This project abstracts away the odd register ordering internally and exposes the more logical algorithm shapes externally.
 
 After all, it makes far more sense to have algorithm 0 route operators 1 -> 2 -> 3 -> 4 rather than 1 -> 3 -> 2 -> 4 doesn't it?

@@ -28,7 +28,7 @@ There are three main options:
 
 ### Recommendation: EverDrive X7 USB
 
-Whilst connectivity via the controller port might be fine for simple use cases, the controller port's relatively slow speed makes it unsuitable for playback of busy MIDI sequences. MegaWiFi support is relatively new and not throughly tested. EverDrive PRO works but requires a special build of the Hairless MIDI<->Serial Bridge due to the USB interface that it uses.
+Whilst connectivity via the controller port might be fine for simple use cases, the controller port's relatively slow speed makes it unsuitable for playback of busy MIDI sequences. MegaWiFi support is relatively new and not throughly tested. EverDrive PRO works but requires a specific forks of "MIDI to serial" tooling the due to the messaging protocol that it uses.
 
 ## Software
 

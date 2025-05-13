@@ -33,6 +33,7 @@ Send these to any MIDI channel.
 | LFO Frequency     | 1   | 8       |
 | Ch 3 Special Mode | 80  | 2       |
 | Polyphonic Mode   | 84  | 2       |
+| DAC Enable        | 78  | 2       |
 
 Range determines how the possible 128 MIDI values are divided to give the respective YM2612 register value, using the formula `midiValue / (128 / range) = registerValue` (e.g. MIDI value of 32, with a range of 8 translates into to a YM2612 register value of 2)
 

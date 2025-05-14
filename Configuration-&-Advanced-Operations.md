@@ -1,3 +1,5 @@
+# SysEx
+
 The interface is configurable by sending SysEx messages to the Mega Drive. There are also a number of advanced operations which have a specific effect when received. A list of all possible SysEx messages are given below:
 
 | Name                            | SysEx (Hexadecimal)     | Description                                                                                                                                                                                        |
@@ -12,3 +14,10 @@ The interface is configurable by sending SysEx messages to the Mega Drive. There
 | Invert Total Level  | `00 22 77 07 xx`   | Invert Total Level values sent via CC to match GenMDM's behaviour of inverting the value. This makes controlling the value from a MIDI controller more intuitive. The on-screen FM parameter table will continue to display the actual value sent to the YM2612.<br/>_xx_ = Disable (`00`) / Enable (`01`)                                                           |
 | Direct Write To YM2612 (Bank 0) | `00 22 77 08 0x 0x 0y 0y` | Writes data to the registers of the YM2612 directly (reg bank/part 0). Useful for performing YM2612 operations which are unhandled by the interface at a MIDI CC level. `x` is an 8-bit value which represents the YM2612 register. It should be split into two 4-bit nibbles (for example, register 0xB1 will become `0B 01`). `y` represents the 8-bit register data and should be split in a similar fashion to `x`. |
 | Direct Write To YM2612 (Bank 1) | `00 22 77 09 0x 0x 0y 0y` | Writes data to the registers of the YM2612 directly (reg bank/part 1). See the Bank 0 SysEx above for more information. |
+
+# User Preferences
+
+There is a set of user preferences which can be defined within the source code which will determine the default behaviour of the interface. This is useful if you're unable to easily pass SysEx commands to the interface to configure it upon boot.
+
+One of the most powerful preferences here is the **start-up MIDI sequence** option which allows you to define a sequence of MIDI messsages that will be processed at start-up and when a MIDI reset event is received. This allows you to automatically set any of the above SysEx messages, CCs, or any valid MIDI sequence. 
+

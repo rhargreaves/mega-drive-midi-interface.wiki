@@ -1,5 +1,5 @@
 You can [re-configure the MIDI mappings](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/Configuration-&-Advanced-Operations) 
-manually by sending the appropriate SysEx messages.
+manually by sending the appropriate SysEx messages. You can also change the default mapping that the interface starts with by modifying the [user preferences](https://github.com/rhargreaves/mega-drive-midi-interface/tree/main/src/user_prefs.h) and re-compiling.
 
 ## Auto (default)
 

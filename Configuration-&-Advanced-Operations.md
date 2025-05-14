@@ -17,7 +17,7 @@ The interface is configurable by sending SysEx messages to the Mega Drive. There
 
 # User Preferences
 
-There is a set of user preferences which can be defined within the source code which will determine the default behaviour of the interface. This is useful if you're unable to easily pass SysEx commands to the interface to configure it upon boot.
+A set of [user preferences are defined](https://github.com/rhargreaves/mega-drive-midi-interface/blob/main/src/user_prefs.h) which will determine the default behaviour of the interface. This is useful if you're unable to easily pass SysEx commands to the interface to configure it and wish to have the interface configure itself at boot.
 
 One of the most powerful preferences here is the **start-up MIDI sequence** option which allows you to define a sequence of MIDI messsages that will be processed at start-up and when a MIDI reset event is received. This allows you to automatically set any of the above SysEx messages, CCs, or any valid MIDI sequence. 
 

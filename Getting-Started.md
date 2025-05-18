@@ -19,7 +19,7 @@ There are three main options:
 **2. Controller Port Serial Connection**
 
 * Any flash cart (EverDrive PRO, X7, X5, X3, clone etc)
-* Serial cable to controller port (port 2) [based on these specifications](https://github.com/rhargreaves/mega-drive-serial-port#hardware) 
+* Serial cable to controller port 2 (or the ext/modem port [via configuration](https://github.com/rhargreaves/mega-drive-midi-interface/blob/4126f44157e482794ca93ea5583c752170be3942/src/user_prefs.h#L32)) [based on these specifications](https://github.com/rhargreaves/mega-drive-serial-port#hardware)
 
 **3. MegaWiFi**
 

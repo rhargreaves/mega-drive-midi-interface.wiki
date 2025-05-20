@@ -31,7 +31,7 @@ These are supported across FM and PSG channels:
 
 | RPN (MSB, LSB) | Name | Description |
 | -------------- | ----------- | ---- |
-| 0, 0           | Pitch Bend Sensitivity | Set the +/- range of semitones via the Data Entry MSB, and the +/- range of cents via the LSB. |
+| 0, 0           | Pitch Bend Sensitivity | Set the +/- range of semitones via the Data Entry MSB CC, and the +/- range of cents via the Data Entry LSB CC. |
 
 ## Global FM
 

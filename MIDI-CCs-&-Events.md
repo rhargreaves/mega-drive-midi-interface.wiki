@@ -16,12 +16,22 @@ These are supported across FM and PSG channels:
 | --- | --------------------- | ---------------------------------------------------------------------- | -------------------------------------------------- |
 | 5   | Portamento Time       | Otherwise known as Glide Rate. Constant rate (wider note distances take longer to complete). Initial value is 64.                                                       | 0: Shortest<br>127: Longest  |
 | 7   | Channel Volume        | Output Operator Total Level (FM),<br/>Attenuation (PSG)                | 0 - 127: [Logarithmic](https://github.com/rhargreaves/mega-drive-midi-interface/blob/140b8dcf3290987bf5d63586808f8ba4b1b0dcf0/src/synth.c#L16)             |
+| 6   | Data Entry (MSB)      | Sets the top 8-bits of the value of the currently selected RPN | 0 - 127 |
 | 10  | Panning               | Stereo                                                                 | 0 - 31: Left<br>32 - 95: Centre<br>96 - 127: Right |
+| 38  | Data Entry (LSB)      | Sets the bottom 8-bits of the value of the currently selected RPN | 0 - 127 |
 | 65  | Portamento On/Off     | Enables portamento/glide for concurrently played notes (legato style). Only effective for static/monophonic channels.      | 0 - 63: Off<br>64 - 127: On  |
-| 85  | Fine Tune             | Detunes the channel. When notes are mirrored across channels, this can aid in creating unison/chorus effects.         | 0: -64 cents<br>64: 0 cents<br>127: +63 cents |     
+| 85  | Fine Tune             | Detunes the channel. When notes are mirrored across channels, this can aid in creating unison/chorus effects.         | 0: -64 cents<br>64: 0 cents<br>127: +63 cents |
+| 100 | RPN (LSB)             | Selects the respective RPN's LSB. Default is 127 (null RPN) | 0 - 127 |
+| 101 | RPN (MSB)             | Selects the respective RPN's MSB. Default is 127 (null RPN) | 0 - 127 |
 | 120 | All Sounds Off        | Same as CC 123                                                         | Any                                                |
 | 121 | Reset All Controllers | Reset MIDI parameters and dynamic channel mappings (dynamic mode only) | Any                                                |
 | 123 | All Notes Off         | Key Off (FM),<br/>Max. Attenuation (PSG)                               | Any                                                |
+
+## Registered Parameter Numbers (RPNs)
+
+| RPN (MSB, LSB) | Name | Description |
+| -------------- | ----------- | ---- |
+| 0, 0           | Pitch Bend Sensitivity | Set the +/- range of semitones via the Data Entry MSB, and the +/- range of cents via the LSB. |
 
 ## Global FM
 
@@ -67,7 +77,7 @@ Range determines how the possible 128 MIDI values are divided to give the respec
 
 ### SSG-EG
 
-See the Plutiedev site for a [description of the SSG-EG register](https://plutiedev.com/ym2612-registers#reg-90). 
+See the Plutiedev site for a [description of the SSG-EG register](https://plutiedev.com/ym2612-registers#reg-90).
 
 | Effect                   | CC Values |
 | ------------------------ | --------- |

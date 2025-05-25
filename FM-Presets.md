@@ -1,18 +1,56 @@
 There are 128 presets, roughly in line with the General MIDI spec. They are based on [Wohlstand's XG bank from libOPNMIDI](https://github.com/Wohlstand/libOPNMIDI/blob/master/fm_banks/xg.wopn). The interface defaults all FM channels to instrument 0 (Grand Piano) on start-up.
 
+You can also define up to 128 user presets (each taking place of a built-in preset).
+
 ## Changing Presets
 
 Sending a MIDI program change (0xC) message will select a pre-defined FM preset. 
 
 If MIDI channel 10 is mapped to an FM channel, the interface will make use of a separate bank of percussion instruments. By default, MIDI channel 10 is set to the PSG noise channel. To map MIDI channel 10 to FM channel 6 (for example), use the SysEx sequence `00 22 77 00 09 05`.
 
-## Defining Presets
+## User Presets
 
-Currently the only way to change the built-in presets is to modify the `FmChannel` definitions in [`presets.c`](https://github.com/rhargreaves/mega-drive-midi-interface/blob/master/src/presets.c) and re-compile the ROM.
+### Loading an FM instrument via SysEx
+
+First send the SysEx message header:
+
+* `type`: Type of preset. FM = 0.
+* `program`: The MIDI program the user preset will be stored under (0-127)
+
+```
+F0 00 22 77 0A <type> <program>
+```
+
+Then send channel FM parameters:
+
+```
+<alg> <fb> <ams> <fms>
+```
+
+* `alg`: Algorithm (0-7)
+* `fb`: Feedback (0-7)
+* `ams`: AMS (0-3)
+* `fms`: FMS (0-7)
+
+Then send operator FM parameters (x 4):
+
+```
+<mul> <dt> <ar> <rs> <dr> <am> <sl> <sr> <rr> <tl> <ssg>
+```
+
+Finish by sending the SysEx closing byte: 
+
+```
+F7
+```
+
+## Changing Built-In Presets
+
+You can change the built-in presets by modifying the `FmPreset` definitions in [`presets.c`](https://github.com/rhargreaves/mega-drive-midi-interface/blob/master/src/presets.c) and re-compile the ROM.
 
 ```c
-static const FmChannel M_BANK_0_INST_0_GRANDPIANO = 
-    { 2, 0, 3, 0, 0, 0, 0, { 
+static const FmPreset M_BANK_0_INST_0_GRANDPIANO = 
+    { 2, 0, 0, 0, { 
       { 1, 0, 26, 1, 7, 0, 7, 4, 1, 39, 0 }, // op 1
       { 2, 7, 31, 3, 23, 0, 9, 15, 1, 4, 0 }, // op 2
       { 4, 6, 24, 1, 9, 0, 6, 9, 7, 36, 0 }, // op 3
@@ -20,37 +58,31 @@ static const FmChannel M_BANK_0_INST_0_GRANDPIANO =
     } };
 ```
 
-The structure of `FmChannel` is as follows:
+The structure of `FmPreset` is as follows:
 
 ```c
-typedef struct FmChannel {
-    u8 algorithm;
-    u8 feedback;
-    u8 stereo;       // ignored in presets - set to 0
-    u8 ams;
-    u8 fms;
-    u8 octave;       // ignored in presets - set to 0
-    u16 freqNumber;  // ignored in presets - set to 0
+typedef struct FmPreset {
+    u8 algorithm : 3;
+    u8 feedback : 3;
+    u8 ams : 2;
+    u8 fms : 3;
     Operator operators[4];
-} FmChannel;
+} FmPreset;
 
 typedef struct Operator {
-    u8 multiple;
-    u8 detune;
-    u8 attackRate;
-    u8 rateScaling;
-    u8 decayRate;
-    u8 amplitudeModulation;
-    u8 sustainLevel;
-    u8 sustainRate;
-    u8 releaseRate;
-    u8 totalLevel;
-    u8 ssgEg;
+    u8 multiple : 4;
+    u8 detune : 3;
+    u8 attackRate : 5;
+    u8 rateScaling : 2;
+    u8 decayRate : 5;
+    u8 amplitudeModulation : 1;
+    u8 sustainLevel : 4;
+    u8 sustainRate : 5;
+    u8 releaseRate : 4;
+    u8 totalLevel : 7;
+    u8 ssgEg : 4;
 } Operator;
 ```
-
-Note the fields whose values are ignored. These are determined by whatever note is played, and the MIDI pan value of each channel.
-
 Pay also close attention to the order of the operators. They are defined in sequential order (1, 2, 3, 4), rather than register order (1, 3, 2, 4). Check out the [algorithm diagrams](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/FM-Algorithms) as these use the same ordering.
 
 ### Percussive Presets

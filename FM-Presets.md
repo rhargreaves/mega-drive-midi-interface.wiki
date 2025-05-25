@@ -1,10 +1,8 @@
-There are 128 presets, roughly in line with the General MIDI spec. They are based on [Wohlstand's XG bank from libOPNMIDI](https://github.com/Wohlstand/libOPNMIDI/blob/master/fm_banks/xg.wopn). The interface defaults all FM channels to instrument 0 (Grand Piano) on start-up.
-
-You can also define up to 128 user presets (each taking place of a built-in preset).
+There are 128 built-in presets. They are based on [Wohlstand's XG bank from libOPNMIDI](https://github.com/Wohlstand/libOPNMIDI/blob/master/fm_banks/xg.wopn). The interface defaults all FM channels to instrument 0 (Grand Piano) on start-up. You can also define up to 128 user presets (each taking place of a built-in preset).
 
 ## Changing Presets
 
-Sending a MIDI program change (0xC) message will select a pre-defined FM preset. 
+Sending a MIDI program change (0xC) message will change FM preset. 
 
 If MIDI channel 10 is mapped to an FM channel, the interface will make use of a separate bank of percussion instruments. By default, MIDI channel 10 is set to the PSG noise channel. To map MIDI channel 10 to FM channel 6 (for example), use the SysEx sequence `00 22 77 00 09 05`.
 
@@ -12,19 +10,19 @@ If MIDI channel 10 is mapped to an FM channel, the interface will make use of a 
 
 ### Loading an FM instrument via SysEx
 
-First send the SysEx message header:
+Construct the SysEx message as follows: (wrapping the whole thing with `F7 ... F0` as appropriate)
+
+```
+00 22 77 0A <type> <program> ...
+```
 
 * `type`: Type of preset. FM = 0.
 * `program`: The MIDI program the user preset will be stored under (0-127)
 
-```
-F0 00 22 77 0A <type> <program>
-```
-
-Then send channel FM parameters:
+Followed by channel FM parameters:
 
 ```
-<alg> <fb> <ams> <fms>
+... <alg> <fb> <ams> <fms> ...
 ```
 
 * `alg`: Algorithm (0-7)
@@ -32,16 +30,10 @@ Then send channel FM parameters:
 * `ams`: AMS (0-3)
 * `fms`: FMS (0-7)
 
-Then send operator FM parameters (x 4):
+Then operator FM parameters (x 4):
 
 ```
-<mul> <dt> <ar> <rs> <dr> <am> <sl> <sr> <rr> <tl> <ssg>
-```
-
-Finish by sending the SysEx closing byte: 
-
-```
-F7
+... <mul> <dt> <ar> <rs> <dr> <am> <sl> <sr> <rr> <tl> <ssg>
 ```
 
 ## Changing Built-In Presets

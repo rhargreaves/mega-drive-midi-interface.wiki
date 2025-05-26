@@ -1,8 +1,8 @@
 There are 128 built-in presets. They are based on [Wohlstand's XG bank from libOPNMIDI](https://github.com/Wohlstand/libOPNMIDI/blob/master/fm_banks/xg.wopn). The interface defaults all FM channels to instrument 0 (Grand Piano) on start-up. You can also define up to 128 user presets (each taking place of a built-in preset).
 
-## Changing Presets
+## Selecting a Preset
 
-Sending a MIDI program change (0xC) message will change FM preset. 
+Sending a MIDI program change (0xC) message will select an FM preset. 
 
 If MIDI channel 10 is mapped to an FM channel, the interface will make use of a separate bank of percussion instruments. By default, MIDI channel 10 is set to the PSG noise channel. To map MIDI channel 10 to FM channel 6 (for example), use the SysEx sequence `00 22 77 00 09 05`.
 
@@ -35,6 +35,8 @@ Then operator FM parameters (x 4):
 ```
 ... <mul> <dt> <ar> <rs> <dr> <am> <sl> <sr> <rr> <tl> <ssg>
 ```
+
+You should get a message on the UI saying a preset has been loaded.
 
 ## Changing Built-In Presets
 

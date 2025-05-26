@@ -101,7 +101,7 @@ These are defined in a similar way to `FmChannel` but have an additional `key` v
 
 ```c
 static const PercussionPreset P_BANK_0_INST_30_CASTANETS = 
-    { { 4, 3, 3, 0, 0, 0, 0, { 
+    { { 4, 3, 0, 0, { 
         { 9, 0, 31, 0, 11, 0, 15, 0, 15, 23, 0 }, 
         { 4, 0, 31, 2, 20, 0, 15, 0, 15, 13, 0 },
         { 1, 0, 31, 0, 19, 0, 15, 0, 15, 15, 0 }, 

@@ -34,7 +34,7 @@ Followed by channel FM parameters:
 * `ams`: AMS (0-3)
 * `fms`: FMS (0-7)
 
-Then operator FM parameters (x 4):
+Then the sets of operator FM parameters (repeat 4 times):
 
 ```
 ... <mul> <dt> <ar> <rs> <dr> <am> <sl> <sr> <rr> <tl> <ssg>

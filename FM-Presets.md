@@ -56,7 +56,7 @@ You should get a message on the UI saying a preset has been loaded. Check out th
 
 ## Changing Built-In Presets
 
-You can change the built-in presets by modifying the `FmPreset` definitions in [`presets.c`](https://github.com/rhargreaves/mega-drive-midi-interface/blob/master/src/presets.c) and re-compile the ROM.
+You can change the built-in presets by modifying the `FmPreset` definitions in [`presets.c`](https://github.com/rhargreaves/mega-drive-midi-interface/blob/master/src/presets.c).
 
 ```c
 static const FmPreset M_BANK_0_INST_0_GRANDPIANO = 

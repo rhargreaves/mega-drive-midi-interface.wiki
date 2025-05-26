@@ -40,6 +40,18 @@ Then operator FM parameters (x 4):
 ... <mul> <dt> <ar> <rs> <dr> <am> <sl> <sr> <rr> <tl> <ssg>
 ```
 
+* `mul`: Multiple (0-15)
+* `dt`: Detune (0-7)
+* `ar`: Attack Rate (0-31)
+* `rs`: Rate Scaling (0-3)
+* `dr`: Decay Rate (0-31)
+* `am`: Amplitude Modulation (0-1)
+* `sl`: Sustain Level (0-15)
+* `sr`: Sustain Rate (0-15)
+* `rr`: Release Rate (0-15)
+* `tl`: Total Level (0-127)
+* `ssg`: SSG-EG (0-15)
+
 You should get a message on the UI saying a preset has been loaded. Check out the [load-fm-preset](https://github.com/rhargreaves/mega-drive-midi-interface/blob/main/utils/midi/load-fm-preset) script for an example of how to construct the SysEx message.
 
 ## Changing Built-In Presets

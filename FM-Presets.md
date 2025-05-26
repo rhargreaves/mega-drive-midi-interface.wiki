@@ -54,6 +54,23 @@ Then the sets of operator FM parameters (repeat 4 times):
 
 You should get a message on the UI saying a preset has been loaded. Check out the [load-fm-preset](https://github.com/rhargreaves/mega-drive-midi-interface/blob/main/utils/midi/load-fm-preset) script for an example of how to construct the SysEx message.
 
+### Clearing an FM user preset via SysEx
+
+```
+00 22 77 0B <type> <program>
+```
+
+* `type`: Type of preset. FM = 0.
+* `program`: The MIDI program (0-127) to clear.
+
+### Clearing all FM user presets
+
+```
+00 22 77 0C <type>
+```
+
+* `type`: Type of preset. FM = 0.
+
 ## Changing Built-In Presets
 
 You can change the built-in presets by modifying the `FmPreset` definitions in [`presets.c`](https://github.com/rhargreaves/mega-drive-midi-interface/blob/master/src/presets.c).

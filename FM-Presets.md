@@ -97,7 +97,17 @@ Pay also close attention to the order of the operators. They are defined in sequ
 
 ### Percussive Presets
 
-These are defined in a similar way to `FmChannel` but have an additional `key` value, which is the MIDI pitch value that the preset should be played with when the note/key is triggered.
+These are defined in a similar way to `FmPreset` but have an additional `key` value, which is the MIDI pitch value that the preset should be played with when the note/key is triggered.
+
+
+```c
+typedef struct PercussionPreset {
+    FmPreset preset;
+    u8 key;
+} PercussionPreset;
+```
+
+For example:
 
 ```c
 static const PercussionPreset P_BANK_0_INST_30_CASTANETS = 
@@ -108,15 +118,4 @@ static const PercussionPreset P_BANK_0_INST_30_CASTANETS =
         { 2, 0, 31, 2, 20, 0, 15, 0, 15, 13, 0 } } },
       62 // MIDI pitch 
     };
-
 ```
-
-The structure of `PercussionPreset` is defined as:
-
-```c
-typedef struct PercussionPreset {
-    FmChannel channel;
-    u8 key;
-} PercussionPreset;
-```
-

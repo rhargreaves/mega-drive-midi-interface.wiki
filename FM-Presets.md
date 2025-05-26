@@ -40,7 +40,7 @@ Then operator FM parameters (x 4):
 ... <mul> <dt> <ar> <rs> <dr> <am> <sl> <sr> <rr> <tl> <ssg>
 ```
 
-You should get a message on the UI saying a preset has been loaded.
+You should get a message on the UI saying a preset has been loaded. Check out the [load-fm-preset](https://github.com/rhargreaves/mega-drive-midi-interface/blob/main/utils/midi/load-fm-preset) script for an example of how to construct the SysEx message.
 
 ## Changing Built-In Presets
 

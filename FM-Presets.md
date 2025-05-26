@@ -14,7 +14,7 @@ If MIDI channel 10 is mapped to an FM channel, the interface will make use of a 
 
 You can store the current parameters of any MIDI channel currently assigned to an FM channel by sending **CC 87**, with the value of the MIDI program you want to define. The UI should indicate a preset has been stored this way. You can then retrieve these parameters at any time using the MIDI program change message.
 
-### Load an user FM preset
+### Load a user FM preset
 
 A preset can be loaded via SysEx as follows:
 
@@ -57,7 +57,7 @@ Then the sets of operator FM parameters (repeat 4 times):
 
 You should get a message on the UI saying a preset has been loaded. Check out the [load-fm-preset](https://github.com/rhargreaves/mega-drive-midi-interface/blob/main/utils/midi/load-fm-preset) script for an example of how to construct the SysEx message.
 
-### Clear an user FM preset
+### Clear a user FM preset
 
 SysEx:
 ```

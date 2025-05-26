@@ -14,6 +14,9 @@ The interface is configurable by sending SysEx messages to the Mega Drive. There
 | Invert Total Level  | `00 22 77 07 xx`   | Invert Total Level values sent via CC to match GenMDM's behaviour of inverting the value. This makes controlling the value from a MIDI controller more intuitive. The on-screen FM parameter table will continue to display the actual value sent to the YM2612.<br/>_xx_ = Disable (`00`) / Enable (`01`)                                                           |
 | Direct Write To YM2612 (Bank 0) | `00 22 77 08 0x 0x 0y 0y` | Writes data to the registers of the YM2612 directly (reg bank/part 0). Useful for performing YM2612 operations which are unhandled by the interface at a MIDI CC level. `x` is an 8-bit value which represents the YM2612 register. It should be split into two 4-bit nibbles (for example, register 0xB1 will become `0B 01`). `y` represents the 8-bit register data and should be split in a similar fashion to `x`. |
 | Direct Write To YM2612 (Bank 1) | `00 22 77 09 0x 0x 0y 0y` | Writes data to the registers of the YM2612 directly (reg bank/part 1). See the Bank 0 SysEx above for more information. |
+| Load User Preset | `00 22 77 0A ...` | See [FM Presets](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/FM-Presets) |
+| Clear User Preset | `00 22 77 0B ...` | See [FM Presets](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/FM-Presets) |
+| Clear All User Presets | `00 22 77 0B ...` | See [FM Presets](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/FM-Presets) |
 
 # User Preferences
 

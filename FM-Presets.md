@@ -4,13 +4,15 @@ There are 128 built-in presets. They are based on [Wohlstand's XG bank from libO
 
 Sending a MIDI program change (0xC) message will select an FM preset. 
 
+### Percussion
+
 If MIDI channel 10 is mapped to an FM channel, the interface will make use of a separate bank of percussion instruments. By default, MIDI channel 10 is set to the PSG noise channel. To map MIDI channel 10 to FM channel 6 (for example), use the SysEx sequence `00 22 77 00 09 05`.
 
 ## User Presets
 
 ### Storing current FM channel parameters as a preset
 
-You can store the current parameters of any MIDI channel currently assigned to an FM channel by sending CC 87, with the value of the MIDI program you want to define. The UI should indicate a preset has been stored this way. You can then retrieve these parameters at any time using the MIDI program change message.
+You can store the current parameters of any MIDI channel currently assigned to an FM channel by sending **CC 87**, with the value of the MIDI program you want to define. The UI should indicate a preset has been stored this way. You can then retrieve these parameters at any time using the MIDI program change message.
 
 ### Loading an FM instrument via SysEx
 

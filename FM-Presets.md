@@ -8,9 +8,13 @@ If MIDI channel 10 is mapped to an FM channel, the interface will make use of a 
 
 ## User Presets
 
+### Storing current FM channel parameters as a preset
+
+You can store the current parameters of any MIDI channel currently assigned to an FM channel by sending CC 87, with the value of the MIDI program you want to define. The UI should indicate a preset has been stored this way. You can then retrieve these parameters at any time using the MIDI program change message.
+
 ### Loading an FM instrument via SysEx
 
-Construct the SysEx message as follows: (wrapping the whole thing with `F7 ... F0` as appropriate)
+Construct the SysEx message as follows: (wrapping the whole thing with `F0 ... F7` as appropriate)
 
 ```
 00 22 77 0A <type> <program> ...

@@ -26,19 +26,11 @@ There are three main options:
 * [MegaWiFi cartridge](https://github.com/doragasu/mw)
 * Apple MIDI / RTP-MIDI setup on macOS or compatible
 
-### Recommendation: EverDrive X7 USB
+### Recommendation: EverDrive PRO USB
 
-Whilst connectivity via the controller port might be fine for simple use cases, the controller port's relatively slow speed makes it unsuitable for playback of busy MIDI sequences. MegaWiFi support is relatively new and not throughly tested. EverDrive PRO works but requires a specific forks of "MIDI to serial" tooling the due to the messaging protocol that it uses.
+Whilst connectivity via the controller port might be fine for simple use cases, the controller port's relatively slow speed makes it unsuitable for playback of busy MIDI sequences. MegaWiFi support is relatively new and not throughly tested.
 
 ## Software
-
-### EverDrive X7 USB or Controller Port Serial Cable
-
-You'll need a **MIDI to Serial virtual device**:
-
-* [serialmidi](https://github.com/raspy135/serialmidi) (Windows, macOS & Linux). You may also need a **MIDI loop device** (so software running on the same PC as the USB connection can use the MIDI interface). In macOS this is possible via the use of a ["IAC Device Bus" creatable from the Audio MIDI Setup utility](https://help.ableton.com/hc/en-us/articles/209774225-Using-virtual-MIDI-buses).
-* [ttymidi](https://github.com/cjbarnes18/ttymidi) (Linux)
-* [Hairless MIDI<->Serial Bridge](http://projectgus.github.io/hairless-midiserial/) (Windows, macOS & Linux). Similar to _serialmidi_, but older and with a GUI. It is no longer in development.
 
 ### EverDrive PRO USB
 
@@ -48,6 +40,13 @@ This method requires data to be sent to the EverDrive in a specific format so th
 * [Fork of ttymidi](https://github.com/rhargreaves/ttymidi-mega-drive-midi-interface) (thanks [jaffa225](https://github.com/jaffa225)!). Use the `-m` or `--megaeverdrivepro` option to support the Mega EverDrive PRO header format.
 * [Fork of Hairless MIDI<->Serial Bridge](https://github.com/rhargreaves/hairless-midiserial) that supports the use of an "EverDrive PRO mode" (Windows, Intel macOS & Linux). [macOS build is available](https://github.com/rhargreaves/hairless-midiserial/releases/tag/v0.5.1) with other operating systems requiring building from source.
 
+### EverDrive X7 USB or Controller Port Serial Cable
+
+You'll need a **MIDI to Serial virtual device**:
+
+* [serialmidi](https://github.com/raspy135/serialmidi) (Windows, macOS & Linux). You may also need a **MIDI loop device** (so software running on the same PC as the USB connection can use the MIDI interface). In macOS this is possible via the use of a ["IAC Device Bus" creatable from the Audio MIDI Setup utility](https://help.ableton.com/hc/en-us/articles/209774225-Using-virtual-MIDI-buses).
+* [ttymidi](https://github.com/cjbarnes18/ttymidi) (Linux)
+* [Hairless MIDI<->Serial Bridge](http://projectgus.github.io/hairless-midiserial/) (Windows, macOS & Linux). Similar to _serialmidi_, but older and with a GUI. It is no longer in development.
 
 ## Utilities
 

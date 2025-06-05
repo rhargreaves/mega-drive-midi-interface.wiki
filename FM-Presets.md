@@ -74,7 +74,22 @@ SysEx:
 00 22 77 0C <type>
 ```
 
+### Dump FM preset
+
+First send a dump request using SysEx:
+```
+00 22 77 0D <type> <program>
+```
+
 * `type`: Type of preset. FM = 0.
+* `program`: The MIDI program (0-127) to clear.
+
+MDMI will then respond with the preset data, in the same format as that which you would use to load a preset, except that the command ID will be `0E` (rather than `0A` when loading):
+
+SysEx response:
+```
+00 22 77 0E <type> <program> <alg> <fb> <ams> <fms> ...
+```
 
 ## Changing Built-In Presets
 

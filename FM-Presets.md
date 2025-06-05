@@ -97,6 +97,23 @@ SysEx response:
 00 22 77 0E <type> <program> <alg> <fb> <ams> <fms> ...
 ```
 
+### Dump FM channel parameters
+
+First send a dump request using SysEx:
+```
+00 22 77 0F <type> <midi_channel>
+```
+
+* `type`: Type of channel. FM = 0.
+* `midi_channel`: The MIDI channel (0-15) assigned to the FM channel from which to dump the parameters
+
+MDMI will then respond with the channel data, in the same format as that which you would use to load a preset, except that the command ID in the response will be `10`:
+
+SysEx response:
+```
+00 22 77 10 <type> <midi_channel> <alg> <fb> <ams> <fms> ...
+```
+
 ## Changing Built-In Presets
 
 You can change the built-in presets by modifying the `FmPreset` definitions in [`presets.c`](https://github.com/rhargreaves/mega-drive-midi-interface/blob/master/src/presets.c).

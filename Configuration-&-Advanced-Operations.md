@@ -17,6 +17,7 @@ The interface is configurable by sending SysEx messages to the Mega Drive. There
 | Load User Preset | `00 22 77 0A ...` | See [FM Presets](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/FM-Presets) |
 | Clear User Preset | `00 22 77 0B ...` | See [FM Presets](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/FM-Presets) |
 | Clear All User Presets | `00 22 77 0C ...` | See [FM Presets](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/FM-Presets) |
+| Dump Preset | `00 22 77 0D ...` | See [FM Presets](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/FM-Presets) |
 
 # User Preferences
 

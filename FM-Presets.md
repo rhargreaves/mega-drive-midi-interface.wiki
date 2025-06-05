@@ -88,7 +88,7 @@ First send a dump request using SysEx:
 ```
 
 * `type`: Type of preset. FM = 0.
-* `program`: The MIDI program (0-127) to clear.
+* `program`: The MIDI program (0-127) to dump.
 
 MDMI will then respond with the preset data, in the same format as that which you would use to load a preset, except that the command ID will be `0E` (rather than `0A` when loading):
 

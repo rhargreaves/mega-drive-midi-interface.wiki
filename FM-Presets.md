@@ -1,5 +1,11 @@
 There are 128 built-in presets. They are based on [Wohlstand's XG bank from libOPNMIDI](https://github.com/Wohlstand/libOPNMIDI/blob/master/fm_banks/xg.wopn). The interface defaults all FM channels to instrument 0 (Grand Piano) on start-up. You can also define up to 128 user presets (each taking place of a built-in preset).
 
+## MDMI CLI
+
+Don't want to mess around with SysEx? The [Mega Drive MIDI Interface CLI](https://github.com/rhargreaves/mdmi-cli) can be used to send these SysEx messages for you and also provide the following functionality:
+* Load presets from DMP, TFI, WOPN files
+* Dump presets to DMP, TFI files
+
 ## Selecting a Preset
 
 Sending a MIDI program change (0xC) message will select an FM preset. 

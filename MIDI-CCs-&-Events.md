@@ -3,7 +3,7 @@
 The following MIDI events are supported:
 
 - Note On/Off
-- Pitch Bend (±2st)
+- Pitch Bend (defaults to ±2st, [configurable](#registered-parameter-numbers-rpns))
 - Program Change (selects FM preset or PSG envelope)
 - Universal SysEx Messages (see [Configuration & Advanced Operations](https://github.com/rhargreaves/mega-drive-midi-interface/wiki/Configuration-&-Advanced-Operations))
 - Reset (resets all parameters)
